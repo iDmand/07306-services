@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Imperial Barbershop - Ask for Jae",
+    "category": "barber",
+    "address": "685 Montgomery St, Jersey City, NJ 07306",
+    "rating": 5.0,
+    "reviewCount": 168,
+    "phone": "(201) 988-4758",
+    "booksyUrl": "https://booksy.com/en-us/8501_imperial-barbershop-ask-for-jae_barber-shop_28561_jersey-city",
+    "booksyId": "8501",
+    "hours": "Mon-Sat: 10:30 AM - 7:00 PM",
+    "description": "Top-rated barbershop in Jersey City. Specializing in haircuts, skin fades, and beard grooming. Book atleast 1-2 days in advance.",
+    "services": [
+      { "name": "Haircut & Beard", "price": 30, "duration": "40 min" },
+      { "name": "Skin Fade & Beard", "price": 40, "duration": "40 min" },
+      { "name": "Shape Up", "price": 20, "duration": "20 min" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Stylebegin Barbershop",
+    "category": "barber",
+    "address": "611 Washington Blvd Suite 182, Jersey City, NJ 07306",
+    "rating": 5.0,
+    "reviewCount": 82,
+    "phone": "",
+    "booksyUrl": "https://booksy.com/en-us/search?q=stylebegin+barbershop&near=jersey+city",
+    "booksyId": "",
+    "hours": "Tue-Sun: 2:00 PM - 8:00 PM",
+    "description": "A laid-back barbershop with a relaxed vibe and expert cuts. Known for clean fades and great customer service.",
+    "services": [
+      { "name": "Haircut", "price": 25, "duration": "30 min" },
+      { "name": "Fade", "price": 30, "duration": "35 min" },
+      { "name": "Beard Trim", "price": 15, "duration": "15 min" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Supremacy Barber Studio",
+    "category": "barber",
+    "address": "123 Newkirk St, Jersey City, NJ 07306",
+    "rating": 4.9,
+    "reviewCount": 145,
+    "phone": "",
+    "booksyUrl": "https://booksy.com/en-us/search?q=supremacy+barber+studio&near=jersey+city",
+    "booksyId": "",
+    "hours": "Mon-Sat: 9:00 AM - 7:00 PM",
+    "description": "Clean, organized studio with friendly staff. Premium cuts and grooming services for men and boys.",
+    "services": [
+      { "name": "Haircut", "price": 28, "duration": "30 min" },
+      { "name": "Skin Fade", "price": 35, "duration": "40 min" },
+      { "name": "Kids Cut", "price": 20, "duration": "25 min" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tradesmen Barbershop",
+    "category": "barber",
+    "address": "297 Grove St, Jersey City, NJ 07306",
+    "rating": 5.0,
+    "reviewCount": 42,
+    "phone": "",
+    "booksyUrl": "https://booksy.com/en-us/search?q=tradesmen+barbershop&near=jersey+city",
+    "booksyId": "",
+    "hours": "Tue-Sun: 10:00 AM - 7:00 PM",
+    "description": "A classic barbershop experience with modern techniques. Known for precision cuts and a welcoming atmosphere.",
+    "services": [
+      { "name": "Haircut", "price": 30, "duration": "35 min" },
+      { "name": "Beard Lineup", "price": 15, "duration": "15 min" },
+      { "name": "Hot Towel Shave", "price": 35, "duration": "30 min" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Luxe Hair Studio",
+    "category": "hair",
+    "address": "440 Central Ave, Jersey City, NJ 07306",
+    "rating": 4.8,
+    "reviewCount": 210,
+    "phone": "(201) 555-0101",
+    "booksyUrl": "https://booksy.com/en-us/search?q=hair+salon&near=07306",
+    "booksyId": "",
+    "hours": "Mon-Sat: 9:00 AM - 8:00 PM",
+    "description": "Full-service hair salon offering cuts, color, blowouts, and treatments for all hair types.",
+    "services": [
+      { "name": "Blowout", "price": 45, "duration": "45 min" },
+      { "name": "Cut & Style", "price": 60, "duration": "60 min" },
+      { "name": "Color", "price": 120, "duration": "120 min" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Glow Nails & Spa",
+    "category": "nails",
+    "address": "318 Newark Ave, Jersey City, NJ 07306",
+    "rating": 4.7,
+    "reviewCount": 95,
+    "phone": "(201) 555-0202",
+    "booksyUrl": "https://booksy.com/en-us/search?q=nail+salon&near=07306",
+    "booksyId": "",
+    "hours": "Mon-Sun: 10:00 AM - 7:00 PM",
+    "description": "Premium nail salon offering manicures, pedicures, gel nails, and nail art in a relaxing environment.",
+    "services": [
+      { "name": "Classic Manicure", "price": 25, "duration": "30 min" },
+      { "name": "Gel Pedicure", "price": 55, "duration": "60 min" },
+      { "name": "Nail Art", "price": 15, "duration": "20 min" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Serenity Skin Care",
+    "category": "skincare",
+    "address": "550 West Side Ave, Jersey City, NJ 07306",
+    "rating": 4.9,
+    "reviewCount": 63,
+    "phone": "(201) 555-0303",
+    "booksyUrl": "https://booksy.com/en-us/search?q=skin+care&near=07306",
+    "booksyId": "",
+    "hours": "Tue-Sat: 10:00 AM - 6:00 PM",
+    "description": "Expert estheticians providing facials, chemical peels, microdermabrasion, and personalized skincare treatments.",
+    "services": [
+      { "name": "Signature Facial", "price": 80, "duration": "60 min" },
+      { "name": "Chemical Peel", "price": 100, "duration": "45 min" },
+      { "name": "Microdermabrasion", "price": 90, "duration": "50 min" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Zen Wellness Massage",
+    "category": "massage",
+    "address": "275 Communipaw Ave, Jersey City, NJ 07306",
+    "rating": 4.8,
+    "reviewCount": 128,
+    "phone": "(201) 555-0404",
+    "booksyUrl": "https://booksy.com/en-us/search?q=massage&near=07306",
+    "booksyId": "",
+    "hours": "Mon-Sun: 9:00 AM - 9:00 PM",
+    "description": "Licensed massage therapists offering Swedish, deep tissue, hot stone, and sports massage therapies.",
+    "services": [
+      { "name": "Swedish Massage (60 min)", "price": 90, "duration": "60 min" },
+      { "name": "Deep Tissue (60 min)", "price": 100, "duration": "60 min" },
+      { "name": "Hot Stone Massage", "price": 120, "duration": "75 min" }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "07306-services",
+  "private": true,
+  "scripts": {
+    "install-deps": "cd server && npm install",
+    "build": "cd client && npm install && npm run build",
+    "start": "cd server && node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
